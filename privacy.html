@@ -17,7 +17,7 @@
       <p class="eyebrow">Data and permissions</p>
       <h1>Privacy Policy</h1>
       <p class="lead">Garmin Sync is a personal, single-user Android utility. Data is processed on the owner's phone and exported to the owner's Google Drive.</p>
-      <p class="date">Last updated: <time datetime="2027-01-01">1 January 2027</time></p>
+      <p class="date">Last updated: <time datetime="2027-01-02">2 January 2027</time></p>
     </header>
     <main id="content">
       <section class="card">
@@ -30,6 +30,7 @@
         <p>The app stores records, caches, settings, pending exports and run history in app-private phone storage. It prepares activity and daily health JSON, daily weight and fitness files, dated goal/zone changes, activity archives and structured sync history, then uploads them to the saved Google Drive destination for the owner's use.</p>
         <p>New sync history records include task times, outcomes, sanitized error descriptions and references to exported files. History remains in app-private storage, is copied to the private Drive destination and can be saved as a filtered CSV. Older PDF histories are imported with their original text and source references; the original PDFs remain preserved. History and exported copies may reveal personal activity dates and should be kept private.</p>
         <p>Background-worker diagnostics retain the work stage, sanitized failure reason, failure time, continuation eligibility and subsequent completion time for up to 20 recent failures. These measurements are kept in app-private storage and included in encrypted recovery backups. They do not record exported contents, filenames, file identifiers, credentials or request URLs, and are not added to ordinary Drive exports or diagnostic logs.</p>
+        <p>Optional Alarms &amp; reminders access lets the app wake for a task deadline. A foreground-service notification accompanies scheduled processing. The app records the last alarm delivery time and task attempt times locally for troubleshooting.</p>
         <p>Scheduled and manual sync follow the selected Wi-Fi-only or Wi-Fi-and-mobile-data preference. Pausing sync and publishing stops sync, automatic backups and Drive uploads. Existing records, queued work and Drive files are retained.</p>
         <p>Daily health, weight and fitness files are organized into year and month folders. The weight goals file keeps its existing location. An additional latest-health file copies the newest available daily export and is updated using the same Drive file ID. It contains the same sensitive data as that daily export and may be incomplete. For older monthly weight and fitness files, the app verifies the daily replacements before moving the monthly file to Drive trash. It keeps a conversion receipt on the destination folder for recovery.</p>
         <p>The app filters identifying JSON fields before export. This does not make the remaining data anonymous: activity names, dates, health metrics and GPS tracks may reveal personal details or sensitive locations. Exact downloaded originals retain all returned content, including identifiers and GPS, inside authenticated encryption. Explicit decrypted export produces sensitive plaintext that must be stored privately.</p>
